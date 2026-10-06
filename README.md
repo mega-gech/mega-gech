@@ -1,4 +1,4 @@
-# Hi, I'm Megabi Getaneh 👋
+# Hi, I'm Megabi Getaneh
 
 ### Information Systems Student | Mobile App Developer
 
